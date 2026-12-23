@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(test_bench_vehicle_description)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY config launch meshes rviz urdf DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/vehicle_joints.py scripts/steering.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

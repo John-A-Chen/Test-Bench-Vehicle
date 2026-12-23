@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>test_bench_vehicle_description</name>
+  <version>0.1.0</version>
+  <description>Test-Bench Vehicle: a small Ackermann-steered car, exported from SolidWorks.</description>
+  <maintainer email="176361326+John-A-Chen@users.noreply.github.com">John Alfred Chen</maintainer>
+  <license>See repository</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

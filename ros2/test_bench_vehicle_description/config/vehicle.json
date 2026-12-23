@@ -1,0 +1,83 @@
+{
+ "steering": {
+  "servo": [
+   0.7109706950904136,
+   -5.992756120343223e-06
+  ],
+  "horn_arm": [
+   -0.02400000000000002,
+   0.0
+  ],
+  "servo_limit": 1.0471975511965976,
+  "left": {
+   "kingpin": [
+    0.7107706950904136,
+    0.21404400724387965
+   ],
+   "arm": [
+    0.06240000000000001,
+    0.01630000000000001
+   ],
+   "rod": 0.24595032526914865,
+   "rod_angle": 1.2127156725945032
+  },
+  "right": {
+   "kingpin": [
+    0.7107706950904136,
+    -0.21405599275612036
+   ],
+   "arm": [
+    0.06240000000000001,
+    -0.01629999999999998
+   ],
+   "rod": 0.24595032526914865,
+   "rod_angle": -1.2127156725945032
+  }
+ },
+ "mass_kg": 10.77,
+ "centre_of_mass_m": [
+  0.3362,
+  -0.0003,
+  0.0969
+ ],
+ "inertia_about_centre_kgm2": {
+  "roll": 0.3469,
+  "pitch": 1.1057,
+  "yaw": 1.2981
+ },
+ "weight_on_front_wheels": 0.473,
+ "wheelbase_m": 0.711,
+ "front_track_m": 0.5507,
+ "rear_track_m": 0.567,
+ "wheel_radius_m": 0.0755,
+ "wheel_width_m": 0.033,
+ "size_m": [
+  0.936,
+  0.6,
+  0.466
+ ],
+ "steer_at_full_left_deg": {
+  "left": 30.8,
+  "right": 15.5
+ },
+ "top_speed_mps": 0.92,
+ "motor_stall_torque_nm": 6.7,
+ "gear_diameters_m": {
+  "motor": 0.0389,
+  "axle": 0.0389
+ },
+ "weight_by_material_kg": {
+  "plywood, typical density": 3.247,
+  "wheel: guess for a 150 mm rubber wheel with a steel centre: weigh one": 2.0,
+  "steel": 1.763,
+  "aluminium": 1.448,
+  "solid PLA, assumed": 0.936,
+  "PBT, as set in the CAD": 0.501,
+  "motor: goBILDA page for the 5204 version, which has the same gearbox and 80 mm shaft": 0.465,
+  "camera: Stereolabs ZED 2i datasheet": 0.229,
+  "ABS, as set in the CAD": 0.092,
+  "servo: Core Electronics page for the FeeTech FS5109M": 0.061,
+  "acrylic, as set in the CAD": 0.025
+ },
+ "not_included": "battery, computer, wiring and other electronics (not in the CAD); 20 unsized fasteners"
+}

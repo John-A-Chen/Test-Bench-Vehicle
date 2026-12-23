@@ -27,7 +27,13 @@ cad/
 docs/
   drawings/            PDF drawings
   media/               photos and clips
+ros2/                  ROS 2 model of the car, for RViz on Ubuntu
+tools/                 script that rebuilds the ROS 2 model from the CAD
 ```
+
+## See it in ROS 2
+
+The car is also a ROS 2 model with working steering. Its weight and dimensions are in the same place: [ros2/test_bench_vehicle_description](ros2/test_bench_vehicle_description/README.md).
 
 ## What I learned
 

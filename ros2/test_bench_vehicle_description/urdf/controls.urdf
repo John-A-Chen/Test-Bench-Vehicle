@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot name="vehicle_controls">
+  <link name="base_link"/><link name="servo"/><link name="axle"/>
+  <joint name="servo_joint" type="revolute"><parent link="base_link"/><child link="servo"/><axis xyz="0 0 1"/><limit lower="-1.0472" upper="1.0472" effort="1" velocity="6.5"/></joint>
+  <joint name="rear_axle_joint" type="continuous"><parent link="base_link"/><child link="axle"/><axis xyz="0 1 0"/></joint>
+</robot>
